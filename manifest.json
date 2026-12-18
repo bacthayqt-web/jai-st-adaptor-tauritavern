@@ -1,0 +1,12 @@
+{
+  "display_name": "JAI–ST Scripts Adaptor",
+  "author": "RealRockFM",
+  "version": "0.1.0",
+  "description": "Runs ordered card-embedded or external JAI JavaScript packs in an isolated interpreter.",
+  "js": "index.js",
+  "css": "style.css",
+  "requires": [],
+  "optional": [],
+  "generate_interceptor": "realrockfmJanitorAdapterInterceptor",
+  "loading_order": 110
+}

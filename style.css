@@ -1,0 +1,9 @@
+#rrja-settings { border:1px solid var(--SmartThemeBorderColor,#555);padding:1rem;margin-block:1rem;line-height:1.5;min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere; }
+#rrja-settings :is(input,select,textarea) {width:100%;min-width:0;max-width:100%;box-sizing:border-box;margin-block:.35rem;}
+#rrja-settings textarea {font: .85rem/1.5 monospace;min-height:8rem;resize:vertical;}
+#rrja-settings details {margin-block:.8rem;padding-block:.5rem;border-top:1px solid var(--SmartThemeBorderColor,#555);}
+#rrja-settings summary {cursor:pointer;font-weight:600;}
+#rrja-settings pre {white-space:pre-wrap;overflow-wrap:anywhere;max-height:28rem;overflow:auto;}
+#rrja-settings button {display:inline-block;width:auto;min-width:7rem;max-width:100%;white-space:normal;word-break:normal;overflow-wrap:normal;margin:.3rem .4rem .3rem 0;padding:.5rem .7rem;}
+#rrja-settings .rrja-lane {padding-block:.5rem;}
+#rrja-settings :focus-visible {outline:2px solid currentColor;outline-offset:2px;}
